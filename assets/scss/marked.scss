@@ -33,6 +33,11 @@
     @apply text-bid-bright-pink underline;
   }
 
+  // a highlighted box, for a quote pulled out of the text or a link to act on
+  aside {
+    @apply my-8 px-6 py-4 rounded-md border-l-4 border-solid border-bid-magenta bg-gray-850 text-xl italic font-bold;
+  }
+
   ul,
   ol {
     @apply mb-4 list-inside;

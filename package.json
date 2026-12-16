@@ -18,11 +18,15 @@
   "devDependencies": {
     "cross-env": "^7.0.3",
     "lodash": "^4.17.21",
-    "node-sass": "^9.0.0",
     "nuxt-purgecss": "^1.0.0",
     "prettier": "2.1.2",
     "push-dir": "^0.4.1",
-    "sass-loader": "^10.1.0",
+    "sass": "~1.32.13",
+    "sass-loader": "^10.5.2",
     "tailwindcss": "^1.0.0"
+  },
+  "packageManager": "pnpm@11.22.0",
+  "engines": {
+    "node": ">=26"
   }
 }

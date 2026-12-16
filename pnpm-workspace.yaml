@@ -1,0 +1,6 @@
+# Nuxt 2 resolves vue and its loaders from the project root
+shamefullyHoist: true
+
+allowBuilds:
+  core-js: false
+  nuxt: false
