@@ -1,0 +1,1 @@
+__NUXT_JSONP__("/en/2026-12-16-why-i-made-naito-wallet", {data:[{}],fetch:{},mutations:void 0});
