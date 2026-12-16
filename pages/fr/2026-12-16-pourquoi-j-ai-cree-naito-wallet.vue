@@ -8,6 +8,10 @@
     :link="article.link"
     :hyvorId="article.hyvorId"
   >
+    <aside>
+      Rejoignez la Beta sur
+      <a href="https://naito.one/wallet">naito.one/wallet</a>
+    </aside>
     <p>Salut&nbsp;! Ça fait un bail&nbsp;! Six ans et demi pour être exact.</p>
     <p>
       D'abord, la petite update obligatoire sur les voitures&nbsp;: ma
@@ -44,7 +48,6 @@
       description="Moi, en train de faire bip bip boop dans la Lexus expérimentale"
     ></clickable-image>
 
-    <h3>Mon histoire avec les apps de suivi des dépenses</h3>
     <p>
       Il y a quelques années, j'utilisais une app de suivi des dépenses sur mon
       natel Android, que mon cerveau autiste adorait, parce que je pouvais voir
@@ -67,26 +70,24 @@
       une note ou découvrir d'autres offres partenaires à la con que je n'avais
       pas demandées.
     </p>
-    <p>
-      C'est là que j'ai décidé de faire ma propre app de suivi des dépenses,
-      inspirée des meilleures fonctionnalités de celle que j'utilisais
-      jusque-là. Je suis allé assez loin&nbsp;: j'avais un truc qui marchait
-      plutôt bien et qui pouvait importer les quelques années de données que
-      j'avais déjà saisies dans l'ancienne app. Mais, comme souvent avec mes
-      projets, je suis arrivé à un point du développement où la complexité de la
-      prochaine étape dépassait mon envie de continuer. J'ai arrêté avant
-      d'implémenter la synchronisation, ce qui veut dire que mes données étaient
-      sur mon ordinateur, plus sur mon natel, et du coup j'ai petit à petit
-      arrêté de l'utiliser.
-    </p>
     <clickable-image
-      limit-size
+      beside
       src="/images/articles/2026-12-16-why-i-made-naito-wallet/wallet-prototype.jpg"
       alt="À quoi ressemblait le prototype de Wallet"
       description="À quoi ressemblait le prototype de Wallet"
     ></clickable-image>
+    <p>
+      C'est là que j'ai décidé de faire ma propre app de suivi des dépenses. Je
+      suis allé assez loin&nbsp;: j'avais un truc qui marchait plutôt bien et
+      qui pouvait importer les quelques années de données que j'avais déjà
+      saisies dans l'ancienne app. Mais, comme souvent avec mes projets, je suis
+      arrivé à un point du développement où la complexité de la prochaine étape
+      dépassait mon envie de continuer. J'ai arrêté avant d'implémenter la
+      synchronisation, ce qui veut dire que mes données étaient sur mon
+      ordinateur, plus sur mon natel, et du coup j'ai petit à petit arrêté de
+      l'utiliser.
+    </p>
 
-    <h3>C'est quoi, naito Wallet</h3>
     <p>
       Deux ans plus tard, alors que j'essaie de vendre mon âme pour trouver un
       job, je retombe sur le projet Wallet à moitié fini. Il lui manque plein de
@@ -117,10 +118,6 @@
       me dit «&nbsp;Ça pourrait financer la maison&nbsp;», et que je réponds
       «&nbsp;Quelqu'un a sûrement déjà fait ça&nbsp;». J'avais tort.
     </p>
-    <aside>
-      «&nbsp;Ça pourrait financer la maison&nbsp;» - ma bestie<br />«&nbsp;Quelqu'un
-      a sûrement déjà fait ça&nbsp;» - moi, qui avais tort
-    </aside>
     <p>
       Personne n'a fait d'app de suivi des dépenses chiffrée de bout en bout.
       Personne ne se soucie vraiment de nos données. Plus je testais d'apps
@@ -130,10 +127,6 @@
       paywall, avaient une expérience desktop horrible et pas de vraie
       synchronisation.
     </p>
-    <aside>
-      Personne n'a fait d'app de suivi des dépenses chiffrée de bout en bout.
-      Personne ne se soucie vraiment de nos données.
-    </aside>
     <clickable-image
       limit-size
       src="/images/articles/2026-12-16-why-i-made-naito-wallet/wallet-devices.jpg"
@@ -153,10 +146,6 @@
       Play Store et l'App Store, surtout parce que j'ai besoin de sous (les apps
       des stores n'ont pas de version gratuite).
     </p>
-    <aside>
-      En tant qu'opérateur, je ne peux mathématiquement lire aucune de vos
-      données.
-    </aside>
     <p>
       Je sortirai un deuxième article dans une semaine environ, sur les détails
       techniques croustillants de naito Wallet.
@@ -204,9 +193,6 @@
       soit vous essayez l'app hors ligne (sans compte), soit vous attendez le
       22.12.2026 si toutes les places de la Beta sont déjà prises&nbsp;!
     </p>
-    <aside>
-      Les 15 premières personnes qui s'inscrivent ont 3 mois gratuits.
-    </aside>
     <p><br /></p>
     <p>
       Merci mille fois pour votre soutien, ça compte énormément pour moi. Je

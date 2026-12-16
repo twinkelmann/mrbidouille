@@ -36,7 +36,7 @@ const articles = {
       date: '2026-12-16',
       tags: ['en', 'software', 'naito wallet'],
       img: '/images/articles/2026-12-16-why-i-made-naito-wallet/cover.jpg',
-      title: 'Why I made naito Wallet',
+      title: "I'm so back",
       summary:
         'Six and a half years later, I’m back! Not with a car this time, but with the end-to-end encrypted money tracking app I made, and an open Beta you can join right now...',
       link: '/en/2026-12-16-why-i-made-naito-wallet',
@@ -78,7 +78,7 @@ const articles = {
       date: '2026-12-16',
       tags: ['fr', 'software', 'naito wallet'],
       img: '/images/articles/2026-12-16-why-i-made-naito-wallet/cover.jpg',
-      title: 'Pourquoi j’ai créé naito Wallet',
+      title: 'Mon grand retour',
       summary:
         'Six ans et demi plus tard, je suis de retour ! Pas avec une voiture cette fois, mais avec l’app de suivi des dépenses chiffrée de bout en bout que j’ai créée, et une Beta ouverte que vous pouvez rejoindre dès maintenant...',
       link: '/fr/2026-12-16-pourquoi-j-ai-cree-naito-wallet',

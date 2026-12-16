@@ -29,6 +29,14 @@
     }
   }
 
+  figure.beside {
+    @apply w-1/2 mx-auto;
+
+    @screen md {
+      @apply w-1/3 float-right ml-6 mr-0;
+    }
+  }
+
   a {
     @apply text-bid-bright-pink underline;
   }

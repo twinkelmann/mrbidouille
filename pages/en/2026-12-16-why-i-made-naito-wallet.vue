@@ -8,6 +8,9 @@
     :link="article.link"
     :hyvorId="article.hyvorId"
   >
+    <aside>
+      Join the Beta at <a href="https://naito.one/wallet">naito.one/wallet</a>
+    </aside>
     <p>Hey! Long time no see! Six and a half years to be exact.</p>
     <p>
       A quick mandatory update on the cars, first: my <s>passion</s> obsession
@@ -43,7 +46,6 @@
       description="Me, bip bip booping inside the experimental Lexus"
     ></clickable-image>
 
-    <h3>My journey with money tracking apps</h3>
     <p>
       A few years ago, I was using a money tracking app on my Android phone,
       which my autistic brain really loved, cause I could see complete charts of
@@ -63,9 +65,14 @@
       popups to ask me to buy their premium version, rate them or explore other
       bullshit partner offers I didn't ask for.
     </p>
+    <clickable-image
+      beside
+      src="/images/articles/2026-12-16-why-i-made-naito-wallet/wallet-prototype.jpg"
+      alt="What the Wallet prototype looked like"
+      description="What the Wallet prototype looked like"
+    ></clickable-image>
     <p>
-      That's when I decided to make my own money tracking app, inspired by the
-      best features of the one I'd been using until now. I got pretty far,
+      That's when I decided to make my own money tracking app. I got pretty far,
       having something that worked quite well and could import the few years of
       data I already had entered in the old app. But, as is usually the case
       with my projects, I hit a point in the development where the complexity of
@@ -74,14 +81,7 @@
       point I had my data on my computer, not on my phone any more, and
       therefore I slowly stopped using it.
     </p>
-    <clickable-image
-      limit-size
-      src="/images/articles/2026-12-16-why-i-made-naito-wallet/wallet-prototype.jpg"
-      alt="What the Wallet prototype looked like"
-      description="What the Wallet prototype looked like"
-    ></clickable-image>
 
-    <h3>What is naito Wallet</h3>
     <p>
       Two years later, trying to sell my soul to get a job, I stumble on the
       half-finished Wallet project again. It's missing many features, and the
@@ -110,10 +110,6 @@
       tells me “This could finance the house”, to which I reply “Surely
       someone's already done this”. I was wrong.
     </p>
-    <aside>
-      “This could finance the house” - my bestie<br />“Surely someone's already
-      done this” - me being wrong
-    </aside>
     <p>
       No one has made an end-to-end encrypted money tracking app. No one truly
       cares about our data. The more competitor apps I tested, the more I
@@ -122,10 +118,6 @@
       behind paywalls, had terrible desktop experience and no proper
       synchronization.
     </p>
-    <aside>
-      No one has made an end-to-end encrypted money tracking app. No one truly
-      cares about our data.
-    </aside>
     <clickable-image
       limit-size
       src="/images/articles/2026-12-16-why-i-made-naito-wallet/wallet-devices.jpg"
@@ -144,9 +136,6 @@
       be on the Play Store and App Store, mostly because I need money (the store
       apps do not have a free version).
     </p>
-    <aside>
-      As the operator, I mathematically cannot read any of your data.
-    </aside>
     <p>
       I will release a second article in around a week talking about the juicy
       technical details of naito Wallet.
@@ -191,7 +180,6 @@
       up during this week, so either try the app offline (without account), or
       wait for 22.12.2026 if all the Beta seats are already taken!
     </p>
-    <aside>The first 15 people that sign up get 3 months free.</aside>
     <p><br /></p>
     <p>
       Thank you so much for your support, it means the world to me. I will be in

@@ -1,5 +1,5 @@
 <template>
-  <figure :title="alt" class="w-full">
+  <figure :title="alt" :class="beside ? 'beside' : 'w-full'">
     <a class="w-full h-full" :href="src"
       ><img
         :class="limitSize ? 'max-h-screen-20 mx-auto' : 'w-full'"
@@ -18,6 +18,8 @@ export default {
     description: String,
     // show the image at its own size, no wider than the article and no taller than the screen, instead of stretching it to the article's width
     limitSize: Boolean,
+    // show a small image beside the text that follows it on desktop, and small and centred on mobile
+    beside: Boolean,
   },
   data() {
     return {
