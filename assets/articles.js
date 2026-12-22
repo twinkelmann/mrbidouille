@@ -42,6 +42,17 @@ const articles = {
       link: '/en/2026-12-16-why-i-made-naito-wallet',
       hyvorId: 5,
     },
+    '2026-12-22-popping-the-hood-on-naito-wallet': {
+      date: '2026-12-22',
+      tags: ['en', 'naito wallet', 'database', 'encryption'],
+      img:
+        '/images/articles/2026-12-22-popping-the-hood-on-naito-wallet/cover.jpg',
+      title: 'Popping the hood on naito Wallet',
+      summary:
+        'naito Wallet is out! Time for the juicy technical details: post-quantum keys made from your password, a server I assume is evil, and PostgreSQL running in your browser...',
+      link: '/en/2026-12-22-popping-the-hood-on-naito-wallet',
+      hyvorId: 6,
+    },
   },
   fr: {
     '2020-04-01-introduction': {
@@ -83,6 +94,17 @@ const articles = {
         'Six ans et demi plus tard, je suis de retour ! Pas avec une voiture cette fois, mais avec l’app de suivi des dépenses chiffrée de bout en bout que j’ai créée, et une Beta ouverte que vous pouvez rejoindre dès maintenant...',
       link: '/fr/2026-12-16-pourquoi-j-ai-cree-naito-wallet',
       hyvorId: 5,
+    },
+    '2026-12-22-sous-le-capot-de-naito-wallet': {
+      date: '2026-12-22',
+      tags: ['fr', 'naito wallet', 'base de donnée', 'chiffrement'],
+      img:
+        '/images/articles/2026-12-22-popping-the-hood-on-naito-wallet/cover.jpg',
+      title: 'Sous le capot de naito Wallet',
+      summary:
+        'naito Wallet est sorti ! Place aux détails techniques croustillants : des clés post-quantiques tirées de votre mot de passe, un serveur que je considère comme malveillant, et PostgreSQL qui tourne dans votre navigateur...',
+      link: '/fr/2026-12-22-sous-le-capot-de-naito-wallet',
+      hyvorId: 6,
     },
   },
   list: {
