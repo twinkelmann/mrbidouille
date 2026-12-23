@@ -1,5 +1,38 @@
+import fs from 'fs'
+import path from 'path'
+import articles from './assets/articles'
+
+const siteUrl = 'https://mrbidouille.ch'
+
+function sitemap() {
+  const pages = ['/', '/articles/', '/about/'].map((loc) => ({ loc }))
+  const posts = [...articles.list.en, ...articles.list.fr].map((article) => ({
+    loc: `${article.link}/`,
+    lastmod: article.date,
+  }))
+  const urls = [...pages, ...posts].map(
+    ({ loc, lastmod }) =>
+      `  <url><loc>${siteUrl}${loc}</loc>${
+        lastmod ? `<lastmod>${lastmod}</lastmod>` : ''
+      }</url>`
+  )
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${urls.join('\n')}
+</urlset>
+`
+}
+
 export default {
   target: 'static',
+  hooks: {
+    'generate:done'(generator) {
+      fs.writeFileSync(
+        path.join(generator.distPath, 'sitemap.xml'),
+        sitemap()
+      )
+    },
+  },
   /*
    ** Headers of the page
    */
