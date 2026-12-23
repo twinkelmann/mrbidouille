@@ -26,6 +26,7 @@
       </section>
       <!-- article content -->
       <section
+        ref="content"
         class="marked px-6 md:px-16 lg:px-32 xl:px-0 xl:mx-auto xl:w-300"
       >
         <slot />
@@ -93,6 +94,38 @@ export default {
     summary: String,
     link: String,
     hyvorId: Number,
+  },
+  mounted() {
+    const taken = new Set()
+    for (const heading of this.$refs.content.querySelectorAll('h3, h4, h5')) {
+      heading.id = heading.id || this.uniqueSlug(heading.textContent, taken)
+      taken.add(heading.id)
+      const link = document.createElement('a')
+      link.href = `#${heading.id}`
+      link.className = 'heading-anchor'
+      link.append(...heading.childNodes)
+      heading.append(link)
+    }
+    // the ids did not exist when the browser first looked for the hash
+    const target = location.hash && document.getElementById(location.hash.slice(1))
+    if (target) {
+      target.scrollIntoView()
+    }
+  },
+  methods: {
+    uniqueSlug(text, taken) {
+      const base = text
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, '-')
+        .replace(/^-|-$/g, '')
+      let slug = base
+      for (let i = 2; taken.has(slug); i++) {
+        slug = `${base}-${i}`
+      }
+      return slug
+    },
   },
   computed: {
     random() {
