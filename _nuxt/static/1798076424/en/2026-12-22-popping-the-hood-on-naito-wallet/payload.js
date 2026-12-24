@@ -1,0 +1,1 @@
+__NUXT_JSONP__("/en/2026-12-22-popping-the-hood-on-naito-wallet", {data:[{}],fetch:{},mutations:void 0});
