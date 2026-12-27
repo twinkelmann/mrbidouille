@@ -58,7 +58,7 @@
     <p>
       Well, now that I got my way of speaking out of the way, we can get on our
       way. (I tried to translate the stupid stuff
-      <nuxt-link to="/fr/2020-04-01-introduction">I said in French</nuxt-link>,
+      <nuxt-link to="/fr/2020-04-01-introduction/">I said in French</nuxt-link>,
       but I'm afraid I can't come up with the same level of language shitery in
       English). I've been getting into cars in the last 2 years. Half of it was
       due to the Japanese anime Initial D and the other half, the simple fact
@@ -168,7 +168,7 @@
       Bidouille
       <span class="text-sm text-gray-300"
         >(It's my username. If you have no idea what it means, check out
-        <nuxt-link to="/about">the "About" page</nuxt-link>)</span
+        <nuxt-link to="/about/">the "About" page</nuxt-link>)</span
       >
     </p>
   </article-shell>

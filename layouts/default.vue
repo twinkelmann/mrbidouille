@@ -44,6 +44,19 @@ import SubscribeForm from '../components/subscribeform.vue'
 import ministore from '../assets/ministore'
 
 export default {
+  head() {
+    // GitHub Pages serves every page with a trailing slash
+    const path = this.$route.path.replace(/\/?$/, '/')
+    return {
+      link: [
+        {
+          hid: 'canonical',
+          rel: 'canonical',
+          href: ministore.SITE_URL + path,
+        },
+      ],
+    }
+  },
   components: {
     Appbar,
     Appfooter,

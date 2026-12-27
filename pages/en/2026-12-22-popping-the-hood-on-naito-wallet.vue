@@ -52,7 +52,7 @@
       <li>The “business logic”</li>
     </ul>
     <p>
-      Like I said <a href="/en/2026-12-16-why-i-made-naito-wallet">before</a>,
+      Like I said <a href="/en/2026-12-16-why-i-made-naito-wallet/">before</a>,
       it started with the business logic, two years ago, but that's the least
       interesting part, so I will skip it today.
     </p>
@@ -544,18 +544,18 @@
       another regular change. Every row has a UUID. When the client or the
       server receives a row, if another row with the same UUID exists, it simply
       keeps the one that was written last. This handles very cleanly working on
-      multiple devices, some online and some offline, with very minimal data
-      loss. The only thing you could lose is if you change one part of a record
-      offline, say the date, then before that device goes online, you edit the
-      amount from another device. When the conflict resolves, the amount change
-      wins, and the date goes back to the old value. The last-write-wins is per
-      row, not per column. To make it per column means only the frontend can
-      ensure the integrity, since the columns are encrypted and the backend
-      never sees them. Here, frontend and backend agree in a well orchestrated
-      manner. Considering naito Wallet's use case (users mostly online, shared
-      wallets mostly for reading, existing records rarely changed), this method
-      of conflict resolution is absolutely perfect: blazing fast, resistant to
-      errors and repetition.
+      multiple devices, some online and some offline. Online, the other device
+      already has your change, so nothing is lost. The only thing you could lose
+      is if you change one part of a record offline, say the date, then before
+      that device goes online, you edit the amount from another device. When the
+      conflict resolves, the amount change wins, and the date goes back to the
+      old value. The last-write-wins is per row, not per column. To make it per
+      column means only the frontend can ensure the integrity, since the columns
+      are encrypted and the backend never sees them. Here, frontend and backend
+      agree in a well orchestrated manner. Considering naito Wallet's use case
+      (users mostly online, shared wallets mostly for reading, existing records
+      rarely changed), this method of conflict resolution is absolutely perfect:
+      blazing fast, resistant to errors and repetition.
     </p>
     <clickable-image
       src="/images/articles/2026-12-22-popping-the-hood-on-naito-wallet/last-write-wins.png"

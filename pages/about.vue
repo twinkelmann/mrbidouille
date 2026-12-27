@@ -49,11 +49,11 @@
       <p class="my-2">
         I'll stay mostly anonymous. If you want to know the information i cared
         to share about myself, check out my introduction post here (
-        <nuxt-link class="nice-link" to="/en/2020-04-01-introduction"
+        <nuxt-link class="nice-link" to="/en/2020-04-01-introduction/"
           >en</nuxt-link
         >
         /
-        <nuxt-link class="nice-link" to="/fr/2020-04-01-introduction"
+        <nuxt-link class="nice-link" to="/fr/2020-04-01-introduction/"
           >fr</nuxt-link
         >).
       </p>
@@ -114,11 +114,11 @@
         Je compte rester majoritairement anonyme. Si vous voulez connaître les
         informations que j'ai décidé de partager sur moi, je vous invite à lire
         mon poste d'introduction ici (
-        <nuxt-link class="nice-link" to="/en/2020-04-01-introduction"
+        <nuxt-link class="nice-link" to="/en/2020-04-01-introduction/"
           >en</nuxt-link
         >
         /
-        <nuxt-link class="nice-link" to="/fr/2020-04-01-introduction"
+        <nuxt-link class="nice-link" to="/fr/2020-04-01-introduction/"
           >fr</nuxt-link
         >).
       </p>

@@ -111,12 +111,12 @@
       someone's already done this”. I was wrong.
     </p>
     <p>
-      No one has made an end-to-end encrypted money tracking app. No one truly
-      cares about our data. The more competitor apps I tested, the more I
-      realized how average they were, and how they all wanted to log into my
-      bank, spam me with emails and notifications, lock the most basic features
-      behind paywalls, had terrible desktop experience and no proper
-      synchronization.
+      I couldn't find a single end-to-end encrypted money tracking app I wanted
+      to use. Almost no one truly cares about our data. The more competitor apps
+      I tested, the more I realized how average they were, and how they all
+      wanted to log into my bank, spam me with emails and notifications, lock
+      the most basic features behind paywalls, had terrible desktop experience
+      and no proper synchronization.
     </p>
     <clickable-image
       limit-size
@@ -125,16 +125,16 @@
     ></clickable-image>
     <p>
       So yeah, that's naito Wallet: end-to-end encrypted money tracking for the
-      many. I made the first app that actually protects your data, because as
-      the operator, I mathematically cannot read any of it. The app is built to
-      work offline-first, on any device, and if you're connected to the
-      internet, it will sync in real-time, with your other devices or your
-      (business) partners. The web app is free, forever, except for the sync
-      feature, because that's the feature that costs me infrastructure. It has
-      an open source APK for your Android custom ROM, for a slightly more native
-      experience (although the web app also works on mobile), and it will soon
-      be on the Play Store and App Store, mostly because I need money (the store
-      apps do not have a free version).
+      many. I made an app that actually protects your data, because as the
+      operator, I mathematically cannot read any of it. The app is built to work
+      offline-first, on any device, and if you're connected to the internet, it
+      will sync in real-time, with your other devices or your (business)
+      partners. The web app is free, forever, except for the sync feature,
+      because that's the feature that costs me infrastructure. It has an APK
+      built from the public source code for your Android custom ROM, for a
+      slightly more native experience (although the web app also works on
+      mobile), and it will soon be on the Play Store and App Store, mostly
+      because I need money (the store apps do not have a free version).
     </p>
     <p>
       I will release a second article in around a week talking about the juicy

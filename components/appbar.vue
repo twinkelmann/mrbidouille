@@ -8,7 +8,7 @@
       >home</nuxt-link
     >
     <nuxt-link
-      to="/articles"
+      to="/articles/"
       class="material-icons text-2xl p-4 text-gray-300 hover:text-gray-100 transition-color-150"
       >view_list</nuxt-link
     >
@@ -17,7 +17,7 @@
       <img class="ml-2 mb-3" src="/images/swiss.svg" alt="Swiss Flag" />
     </div>
     <nuxt-link
-      to="/about"
+      to="/about/"
       class="material-icons text-2xl p-4 text-gray-300 hover:text-gray-100 transition-color-150"
       >info</nuxt-link
     >

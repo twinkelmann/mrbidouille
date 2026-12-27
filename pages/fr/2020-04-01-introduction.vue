@@ -39,7 +39,7 @@
       même&nbsp;! On parle français comme c'est qu'on veut bien, ou bien
       <i
         >(là vous vous demandez ce que j'ai écrit dans
-        <nuxt-link to="/en/2020-04-01-introduction">
+        <nuxt-link to="/en/2020-04-01-introduction/">
           la version anglaise</nuxt-link
         >
         de cet article)</i

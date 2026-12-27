@@ -62,7 +62,7 @@
     </ul>
     <p>
       Comme je le disais
-      <a href="/fr/2026-12-16-pourquoi-j-ai-cree-naito-wallet"
+      <a href="/fr/2026-12-16-pourquoi-j-ai-cree-naito-wallet/"
         >la dernière fois</a
       >, tout a commencé avec la logique métier, il y a deux ans, mais c'est la
       partie la moins intéressante, donc je la saute aujourd'hui.

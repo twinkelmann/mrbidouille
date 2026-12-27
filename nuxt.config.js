@@ -1,18 +1,17 @@
 import fs from 'fs'
 import path from 'path'
 import articles from './assets/articles'
-
-const siteUrl = 'https://mrbidouille.ch'
+import ministore from './assets/ministore'
 
 function sitemap() {
   const pages = ['/', '/articles/', '/about/'].map((loc) => ({ loc }))
   const posts = [...articles.list.en, ...articles.list.fr].map((article) => ({
-    loc: `${article.link}/`,
+    loc: article.link,
     lastmod: article.date,
   }))
   const urls = [...pages, ...posts].map(
     ({ loc, lastmod }) =>
-      `  <url><loc>${siteUrl}${loc}</loc>${
+      `  <url><loc>${ministore.SITE_URL}${loc}</loc>${
         lastmod ? `<lastmod>${lastmod}</lastmod>` : ''
       }</url>`
   )

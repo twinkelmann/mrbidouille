@@ -39,7 +39,7 @@
         <hyvor-talk-comments
           :website-id="HYVOR_TALK_WEBSITE"
           :page-id="hyvorId"
-          :page-url="'https://mrbidouille.ch' + this.link"
+          :page-url="SITE_URL + link"
           loading="lazy"
         ></hyvor-talk-comments>
       </section>
@@ -53,7 +53,7 @@
     </a>
     <!-- Matomo Image Tracker-->
     <img
-      :src="`https://analytics.naito.one/matomo.php?idsite=2&amp;rec=1&amp;action_name=${title}&amp;url=https://mrbidouille.ch${link}&amp;rand=${random}`"
+      :src="`https://analytics.naito.one/matomo.php?idsite=2&amp;rec=1&amp;action_name=${title}&amp;url=${SITE_URL}${link}&amp;rand=${random}`"
       style="width: 1px; height: 1px; border: 0"
       alt="Analytics"
     />
@@ -130,6 +130,9 @@ export default {
   computed: {
     random() {
       return ministore.MATOMO_SEED
+    },
+    SITE_URL() {
+      return ministore.SITE_URL
     },
     HYVOR_TALK_WEBSITE() {
       return ministore.HYVOR_TALK_WEBSITE
