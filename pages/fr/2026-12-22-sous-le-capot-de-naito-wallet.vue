@@ -610,20 +610,21 @@
       le serveur reçoit une ligne, si une autre ligne avec le même UUID existe,
       il garde simplement celle qui a été écrite en dernier. Ça gère très
       proprement le travail sur plusieurs appareils, certains en ligne et
-      d'autres hors ligne, avec une perte de données très minime. Le seul cas où
-      vous pourriez perdre quelque chose, c'est si vous modifiez une partie
-      d'une transaction hors ligne, disons la date, puis, avant que cet appareil
-      repasse en ligne, vous modifiez le montant depuis un autre appareil. Quand
-      le conflit se résout, la modification du montant gagne, et la date revient
-      à l'ancienne valeur. Le last-write-wins se fait par ligne, pas par
-      colonne. Le faire par colonne voudrait dire que seul le frontend peut
-      garantir l'intégrité, puisque les colonnes sont chiffrées et que le
-      backend ne les voit jamais. Ici, frontend et backend se mettent d'accord
-      de manière bien orchestrée. Vu l'usage de naito Wallet (des gens surtout
-      en ligne, des portefeuilles partagés surtout pour la consultation, des
-      transactions existantes rarement modifiées), cette méthode de résolution
-      de conflits est absolument parfaite&nbsp;: ultra rapide, résistante aux
-      erreurs et aux répétitions.
+      d'autres hors ligne. En ligne, l'autre appareil a déjà votre modification,
+      donc rien n'est perdu. Le seul cas où vous pourriez perdre quelque chose,
+      c'est si vous modifiez une partie d'une transaction hors ligne, disons la
+      date, puis, avant que cet appareil repasse en ligne, vous modifiez le
+      montant depuis un autre appareil. Quand le conflit se résout, la
+      modification du montant gagne, et la date revient à l'ancienne valeur. Le
+      last-write-wins se fait par ligne, pas par colonne. Le faire par colonne
+      voudrait dire que seul le frontend peut garantir l'intégrité, puisque les
+      colonnes sont chiffrées et que le backend ne les voit jamais. Ici,
+      frontend et backend se mettent d'accord de manière bien orchestrée. Vu
+      l'usage de naito Wallet (des gens surtout en ligne, des portefeuilles
+      partagés surtout pour la consultation, des transactions existantes
+      rarement modifiées), cette méthode de résolution de conflits est
+      absolument parfaite&nbsp;: ultra rapide, résistante aux erreurs et aux
+      répétitions.
     </p>
     <clickable-image
       src="/images/articles/2026-12-22-popping-the-hood-on-naito-wallet/last-write-wins.webp"

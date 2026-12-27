@@ -119,13 +119,13 @@
       «&nbsp;Quelqu'un a sûrement déjà fait ça&nbsp;». J'avais tort.
     </p>
     <p>
-      Personne n'a fait d'app de suivi des dépenses chiffrée de bout en bout.
-      Personne ne se soucie vraiment de nos données. Plus je testais d'apps
-      concurrentes, plus je me rendais compte à quel point elles étaient bof, et
-      qu'elles voulaient toutes se connecter à ma banque, me spammer d'emails et
-      de notifications, mettre les fonctionnalités les plus basiques derrière un
-      paywall, avaient une expérience desktop horrible et pas de vraie
-      synchronisation.
+      Je n'ai pas trouvé une seule app de suivi des dépenses chiffrée de bout en
+      bout que j'avais envie d'utiliser. Presque personne ne se soucie vraiment
+      de nos données. Plus je testais d'apps concurrentes, plus je me rendais
+      compte à quel point elles étaient bof, et qu'elles voulaient toutes se
+      connecter à ma banque, me spammer d'emails et de notifications, mettre les
+      fonctionnalités les plus basiques derrière un paywall, avaient une
+      expérience desktop horrible et pas de vraie synchronisation.
     </p>
     <clickable-image
       limit-size
@@ -134,17 +134,17 @@
     ></clickable-image>
     <p>
       Donc voilà, c'est ça naito Wallet&nbsp;: suivi de dépenses chiffré de bout
-      en bout, pour les masses. J'ai fait la première app qui protège vraiment
-      vos données, parce qu'en tant qu'opérateur, je ne peux mathématiquement
-      rien lire. L'app est faite pour marcher d'abord hors ligne, sur n'importe
-      quel appareil, et si vous êtes connecté à internet, elle se synchronise en
+      en bout, pour les masses. J'ai fait une app qui protège vraiment vos
+      données, parce qu'en tant qu'opérateur, je ne peux mathématiquement rien
+      lire. L'app est faite pour marcher d'abord hors ligne, sur n'importe quel
+      appareil, et si vous êtes connecté à internet, elle se synchronise en
       temps réel avec vos autres appareils ou avec vos (business) partenaires.
       L'app web est gratuite, pour toujours, sauf la synchronisation, parce que
-      c'est elle qui me coûte de l'infrastructure. Il y a un APK open source
-      pour votre ROM custom Android, pour une expérience un peu plus native
-      (même si l'app web marche aussi sur natel), et elle sera bientôt sur le
-      Play Store et l'App Store, surtout parce que j'ai besoin de sous (les apps
-      des stores n'ont pas de version gratuite).
+      c'est elle qui me coûte de l'infrastructure. Il y a un APK compilé à
+      partir du code source public pour votre ROM custom Android, pour une
+      expérience un peu plus native (même si l'app web marche aussi sur natel),
+      et elle sera bientôt sur le Play Store et l'App Store, surtout parce que
+      j'ai besoin de sous (les apps des stores n'ont pas de version gratuite).
     </p>
     <p>
       Je sortirai un deuxième article dans une semaine environ, sur les détails
