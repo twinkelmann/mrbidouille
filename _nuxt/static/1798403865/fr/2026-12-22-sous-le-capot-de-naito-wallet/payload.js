@@ -1,0 +1,1 @@
+__NUXT_JSONP__("/fr/2026-12-22-sous-le-capot-de-naito-wallet", {data:[{}],fetch:{},mutations:void 0});
